@@ -1,0 +1,15 @@
+# KrownHunter scope allowlist — one domain per line.
+#
+# KrownHunter will ONLY scan hosts listed here (or subdomains of them),
+# and refuses everything else before sending any traffic.
+#
+# Only add assets you are authorized to test:
+#   * your own websites and servers, or
+#   * assets explicitly listed as in-scope by a bug bounty program
+#     you are participating in (and re-check that program's rules —
+#     some programs forbid automated scanning entirely; see RULES.md).
+#
+# Lines starting with # are comments.
+
+# Example: the author's own site.
+bookaura.pythonanywhere.com

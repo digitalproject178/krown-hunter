@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "krownhunter"
+version = "1.0.0"
+description = "Scope-locked, passive, AI-assisted bug bounty research tool"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "KrownHunter contributors" }]
+keywords = ["security", "bug-bounty", "osint", "headers", "tls"]
+dependencies = []
+
+[project.scripts]
+krownhunter = "krownhunter.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/digitalproject178/krown-hunter"
+
+[tool.setuptools]
+packages = ["krownhunter"]
