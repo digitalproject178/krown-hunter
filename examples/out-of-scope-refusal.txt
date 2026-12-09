@@ -1,0 +1,8 @@
+$ python -m krownhunter example.org
+
+========================================================================
+⛔  OUT OF SCOPE — SCAN REFUSED
+========================================================================
+target host 'example.org' is NOT in the scope allowlist (bookaura.pythonanywhere.com). KrownHunter refuses to scan out-of-scope targets. If you are authorized to test this asset, add its domain to your scope file first.
+
+Exit code: 2 (scan refused before any network traffic was sent)
